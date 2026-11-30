@@ -1,12 +1,12 @@
 # ai-dev-basics
 
-AI 과정에서 한 수업 실습과 과제를 한곳에 모은 저장소입니다.
+AI 개발 기초(Python · SQL · 웹 · 데이터 분석 · ML · DL · OpenCV) 실습을 한곳에 모은 저장소입니다.
 
 ## 폴더
 
 | 폴더 | 내용 |
 |---|---|
-| `python/` | 파이썬 기초 실습 (`prj01`~`prj99review`), 주차별 과제 |
+| `python/` | 파이썬 기초 실습 (`prj01`~`prj99review`), 주차별 연습 |
 | `sql/` | SQL 실습 스크립트 |
 | `front/` | HTML·CSS·JS 실습, 웹 페이지 만들기 |
 | `numpy_pandas/` | NumPy·Pandas 실습 |
@@ -33,6 +33,6 @@ AI 과정에서 한 수업 실습과 과제를 한곳에 모은 저장소입니�
 
 ## 따로 있는 프로젝트
 
-- [machine-vision-pipeline](https://github.com/wlgptjd333/machine-vision-pipeline): 교과 9 머신비전
+- [machine-vision-pipeline](https://github.com/wlgptjd333/machine-vision-pipeline): OpenCV 규칙 기반 머신비전 파이프라인
 - [fastapi-sentiment-api](https://github.com/wlgptjd333/fastapi-sentiment-api): FastAPI + Hugging Face 감정분석
 - [handnote-digitizer](https://github.com/wlgptjd333/handnote-digitizer): 미니프로젝트, 손글씨 점검일지 디지털화
