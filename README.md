@@ -1,6 +1,6 @@
 # ai-dev-basics
 
-Python, SQL, 웹, 데이터 분석, 머신러닝, OpenCV 코드 조각을 모아 둔 보관용 저장소입니다. 완성된 프로젝트는 [프로필](https://github.com/wlgptjd333)에 있습니다.
+Python, SQL, 웹, 데이터 분석, 머신러닝, OpenCV 코드 조각을 모아 둔 보관용 저장소다. 완성된 프로젝트는 [프로필](https://github.com/wlgptjd333)에 있다.
 
 | 폴더 | 내용 |
 |---|---|
